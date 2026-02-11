@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เพิ่มนักเรียน (HTML)</title>
+    <style>
+        body {
+            background: #e3f2fd;
+            color: #1565c0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 500px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px #90caf9;
+            padding: 32px 24px;
+        }
+        h1 {
+            text-align: center;
+            color: #1976d2;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select {
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #bbdefb;
+            font-size: 1rem;
+        }
+        button {
+            background: #1976d2;
+            color: #fff;
+            padding: 10px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #1565c0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>เพิ่มนักเรียน (HTML)</h1>
+        <form>
+            <label for="student_id">รหัสนักเรียน</label>
+            <input type="text" id="student_id" name="student_id" required>
+
+            <label for="first_name">ชื่อ</label>
+            <input type="text" id="first_name" name="first_name" required>
+
+            <label for="last_name">นามสกุล</label>
+            <input type="text" id="last_name" name="last_name" required>
+
+            <label for="class">ชั้น</label>
+            <input type="text" id="class" name="class" required>
+
+            <button type="submit">บันทึก</button>
+        </form>
+    </div>
+</body>
+</html>
